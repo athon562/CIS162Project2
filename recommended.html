@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Author: Alan Thon
+        Course: CIS 162
+        Project: 2-3
+        Date: December 6, 2026
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommended Builds | PC Builder's Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PC Builder's Guide</h1>
+        <p>Build Your PC. Your Way.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="components.html">PC Components</a></li>
+            <li><a href="#">Build Guide</a></li>
+            <li><a href="recommended.html">Recommended Builds</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="page-intro">
+            <h2>Find Your Ideal PC Build</h2>
+            <p>Complete the form below to share your budget,
+                preferences, and computer needs.</p>
+        </section>
+
+        <section class="form-container">
+
+            <h2>PC Build Request Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="budget">Budget:</label>
+                <select id="budget" name="budget" required>
+                    <option value="">Select your budget</option>
+                    <option value="500-800">$500 - $800</option>
+                    <option value="800-1200">$800 - $1,200</option>
+                    <option value="1200-1800">$1,200 - $1,800</option>
+                    <option value="1800+">$1,800 and above</option>
+                </select>
+
+                <label for="purpose">Primary Use:</label>
+                <select id="purpose" name="purpose" required>
+                    <option value="">Select primary use</option>
+                    <option value="gaming">Gaming</option>
+                    <option value="school">School</option>
+                    <option value="work">Work</option>
+                    <option value="editing">Video Editing</option>
+                    <option value="general">General Use</option>
+                </select>
+
+                <label for="processor">Preferred Processor:</label>
+                <select id="processor" name="processor">
+                    <option value="none">No Preference</option>
+                    <option value="intel">Intel</option>
+                    <option value="amd">AMD</option>
+                </select>
+
+                <label for="comments">Additional Preferences:</label>
+                <textarea id="comments" name="comments" rows="5"
+                    placeholder="Tell us more about your ideal PC."></textarea>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>PC Builder's Guide</p>
+        <p>Created by Alan Thon | CIS 162 | Project 2-3</p>
+        <p>Last updated: December 6, 2026</p>
+    </footer>
+
+</body>
+</html>
