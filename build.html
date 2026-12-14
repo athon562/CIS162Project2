@@ -1,0 +1,236 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Author: Alan Thon
+        Course: CIS 162
+        Project: 2-4
+        Date: December 13, 2026
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Guide | PC Builder's Guide</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PC Builder's Guide</h1>
+        <p>Build Your PC. Your Way.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="components.html">PC Components</a></li>
+            <li><a href="build.html">Build Guide</a></li>
+            <li><a href="recommended.html">Recommended Builds</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="page-intro">
+            <h2>Step-by-Step PC Build Guide</h2>
+            <p>Follow these instructions to assemble your own
+                computer from start to finish.</p>
+        </section>
+
+        <section class="build-section">
+
+            <h2>How to Build a PC</h2>
+
+            <div class="accordion" id="buildAccordion">
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne"
+                            aria-expanded="true"
+                            aria-controls="collapseOne">
+                            Step 1: Install the CPU
+                        </button>
+                    </h3>
+                    <div id="collapseOne"
+                        class="accordion-collapse collapse show"
+                        role="region"
+                        aria-labelledby="headingOne"
+                        data-bs-parent="#buildAccordion">
+                        <div class="accordion-body">
+                            Carefully align the CPU with the motherboard
+                            socket. Place it gently into the socket and
+                            secure the retention mechanism. Install the
+                            CPU cooler according to its instructions.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo"
+                            aria-expanded="false"
+                            aria-controls="collapseTwo">
+                            Step 2: Install the RAM and SSD
+                        </button>
+                    </h3>
+                    <div id="collapseTwo"
+                        class="accordion-collapse collapse"
+                        role="region"
+                        aria-labelledby="headingTwo"
+                        data-bs-parent="#buildAccordion">
+                        <div class="accordion-body">
+                            Insert the RAM into the recommended memory
+                            slots until it clicks into place. Install
+                            the SSD into the appropriate storage slot
+                            and secure it.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree"
+                            aria-expanded="false"
+                            aria-controls="collapseThree">
+                            Step 3: Install the Motherboard
+                        </button>
+                    </h3>
+                    <div id="collapseThree"
+                        class="accordion-collapse collapse"
+                        role="region"
+                        aria-labelledby="headingThree"
+                        data-bs-parent="#buildAccordion">
+                        <div class="accordion-body">
+                            Place the motherboard inside the computer
+                            case. Align it with the mounting standoffs
+                            and secure it using the appropriate screws.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour">
+                            Step 4: Install the Graphics Card
+                        </button>
+                    </h3>
+                    <div id="collapseFour"
+                        class="accordion-collapse collapse"
+                        role="region"
+                        aria-labelledby="headingFour"
+                        data-bs-parent="#buildAccordion">
+                        <div class="accordion-body">
+                            Insert the graphics card into the appropriate
+                            PCIe slot on the motherboard. Secure the card
+                            to the computer case.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFive"
+                            aria-expanded="false"
+                            aria-controls="collapseFive">
+                            Step 5: Connect Power and Test
+                        </button>
+                    </h3>
+                    <div id="collapseFive"
+                        class="accordion-collapse collapse"
+                        role="region"
+                        aria-labelledby="headingFive"
+                        data-bs-parent="#buildAccordion">
+                        <div class="accordion-body">
+                            With the power supply unplugged, install it
+                            and connect all required power and case cables.
+                            Double-check the connections before plugging
+                            in the computer and turning it on.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="build-section">
+
+            <h2>Key Components for Your Build</h2>
+
+            <div class="card-group">
+
+                <div class="card">
+                    <img src="cpu.jpg" class="card-img-top"
+                        alt="Computer processor">
+                    <div class="card-body">
+                        <h3 class="card-title">Processor</h3>
+                        <p class="card-text">
+                            Choose a processor that meets your performance
+                            needs and is compatible with your motherboard.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="ram.jpg" class="card-img-top"
+                        alt="Computer memory modules">
+                    <div class="card-body">
+                        <h3 class="card-title">Memory</h3>
+                        <p class="card-text">
+                            Consider 16GB of RAM for everyday tasks and
+                            gaming, or 32GB for demanding applications
+                            and multitasking.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="gpu.jpg" class="card-img-top"
+                        alt="Computer graphics card">
+                    <div class="card-body">
+                        <h3 class="card-title">Graphics Card</h3>
+                        <p class="card-text">
+                            Select a graphics card based on your gaming
+                            resolution, performance needs, and budget.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>PC Builder's Guide</p>
+        <p>Created by Alan Thon | CIS 162 | Project 2-4</p>
+        <p>Last updated: December 13, 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

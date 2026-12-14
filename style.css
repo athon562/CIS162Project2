@@ -267,3 +267,71 @@ footer p {
     }
 }
 
+/* Project 2-4: Bootstrap Components */
+
+.build-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.build-section h2 {
+    color: #142b42;
+    margin-bottom: 20px;
+}
+
+/* Bootstrap Accordion */
+
+.build-section .accordion-button {
+    background-color: #142b42;
+    color: white;
+    font-weight: bold;
+}
+
+.build-section .accordion-button:not(.collapsed) {
+    background-color: #345675;
+    color: white;
+}
+
+.build-section .accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+.build-section .accordion-body {
+    background-color: #f4f6f8;
+    padding: 20px;
+}
+
+/* Bootstrap Card Group */
+
+.build-section .card-group .card {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 0;
+    margin: 0;
+}
+
+.build-section .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.build-section .card-body {
+    padding: 20px;
+}
+
+.build-section .card-title {
+    color: #142b42;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.build-section .card-text {
+    text-align: center;
+    line-height: 1.6;
+}
+
