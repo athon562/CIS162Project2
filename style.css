@@ -334,4 +334,121 @@ footer p {
     text-align: center;
     line-height: 1.6;
 }
+/* Project 2-5: Final Homepage */
 
+.final-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.final-hero img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.final-hero-text {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.final-hero-text h2 {
+    color: #142b42;
+}
+
+.final-hero-text p {
+    line-height: 1.7;
+}
+
+/* Homepage Feature Cards */
+
+.final-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.final-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.final-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.final-card h2 {
+    color: #142b42;
+    margin-top: 20px;
+}
+
+.final-card p {
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+/* Homepage Buttons */
+
+.final-button {
+    display: inline-block;
+    background-color: #142b42;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.final-button:hover {
+    background-color: #345675;
+    color: white;
+}
+
+/* Responsive Homepage */
+
+@media screen and (max-width: 768px) {
+    .final-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .final-features {
+        grid-template-columns: 1fr;
+    }
+
+    .final-hero img {
+        height: 250px;
+        min-height: 0;
+    }
+}
+/* Recommended PC Build Specifications */
+
+.build-specs {
+    list-style-type: none;
+    padding: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.build-specs li {
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.final-card h3 {
+    color: #345675;
+    margin: 5px 0 15px;
+}
